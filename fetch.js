@@ -7,7 +7,7 @@ fetch(url)
   .then((datas) => getFunction(datas.data));
 
  const loadwords = (id) => {
-  const url1="https://openapi.programming-hero.com/api/words/all"
+  const url1=`https://openapi.programming-hero.com/api/level/${id}`
 
   fetch(url1)
   .then((response) => response.json())
@@ -24,7 +24,7 @@ fetch(url)
   console.log(id.word)
 
   newDev.innerHTML=`
-  <div class="card border">${id.word}</div>
+  <div class="card h-full border">${id.word}</div>
   `
 
   getid.appendChild(newDev)
