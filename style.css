@@ -1,0 +1,33 @@
+* {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.bangla-font {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.rightLink{
+  border: 2px solid rgb(66, 117, 134);
+  border-radius: 2px;
+  padding: 4px;
+
+  font-weight: 400;
+}
+
+.menuDesign{
+  /* border: 2px solid blue; */
+  border-radius: 4px;
+  padding: 9px;
+
+  background-color:  rgb(66, 117, 134);;
+  color: beige;
+
+ 
+ 
+}
+
+
